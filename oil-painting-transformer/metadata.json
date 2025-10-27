@@ -1,0 +1,5 @@
+{
+  "name": "Oil Painting Transformer",
+  "description": "An application that uses AI to transform your photos into beautiful oil paintings. Upload an image and watch as it's reimagined with realistic brush strokes and rich textures, while preserving the original composition.",
+  "requestFramePermissions": []
+}
